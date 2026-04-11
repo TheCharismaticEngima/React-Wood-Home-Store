@@ -15,10 +15,18 @@ const Footer = () => {
 
              <div className="nav-menu">
                 <ul>
-                    <li><Link to="/" onClick={() => {setMenu("shop"); window.scrollTo(0,0);}}>Shop</Link></li>
-                    <li><Link to="/living" onClick={() => {setMenu("living"); window.scrollTo(0,0);}}>Living Room</Link></li>
-                    <li><Link to="/bedroom" onClick={() => {setMenu("bedroom"); window.scrollTo(0,0);}}>Bedroom</Link></li>
-                    <li><Link to="/decor" onClick={() => {setMenu("decor"); window.scrollTo(0,0);}}>Decor</Link></li>
+                    <li>
+                        <Link to="/" onClick={() => {setMenu("shop"); window.scrollTo(0,0);}}>Shop</Link>
+                    </li>
+                    <li>
+                        <Link to="/living" onClick={() => {setMenu("living"); window.scrollTo(0,0);}}>Living</Link>
+                    </li>
+                    <li>
+                        <Link to="/bedroom" onClick={() => {setMenu("bedroom"); window.scrollTo(0,0);}}>Bedroom</Link>
+                    </li>
+                    <li>
+                        <Link to="/decor" onClick={() => {setMenu("decor"); window.scrollTo(0,0);}}>Decor</Link>
+                    </li>
                 </ul>
              </div>
 

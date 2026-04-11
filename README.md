@@ -24,7 +24,7 @@ A fully responsive React.js e-commerce website for selling furniture and home de
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/woodhome-store.git
+git clone 
 cd woodhome-store
 ```
 

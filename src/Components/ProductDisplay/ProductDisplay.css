@@ -9,6 +9,7 @@
     height: clamp(350px, 60vw, 600px);
     object-fit: cover;
     border-radius: 12px;
+    max-width: 100%;
 }
 .productdisplay-right{
     display: flex;
