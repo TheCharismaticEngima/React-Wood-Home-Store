@@ -2,6 +2,9 @@
 
 A fully responsive React.js e-commerce website for selling furniture and home decor products online. Features modern UI, shopping cart functionality, user authentication, and dynamic product filtering.
 
+Live Demo: [react-wood-home-store.vercel.app](https://react-wood-home-store.vercel.app)
+
+
 ## 🚀 Features
 
 - **Responsive Design**: Fluid layout using CSS clamp() functions for optimal cross-device experience
@@ -98,8 +101,6 @@ src/
 - **Styling**: All components use modular CSS with responsive design
 - **Categories**: Easily add new categories by updating the data file
 
-## 🌟 Live Demo
 
-[Deploy your app and add the live demo link here]
 
 
