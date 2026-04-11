@@ -1,135 +1,95 @@
 .loginsignup {
-
     width: 100%;
-
-    height: 90vh;
-
+    min-height: 90vh;
     background: #fcefe7; /* Soft wood-like background tint */
-
-    padding-top: 100px;
-
+    padding: clamp(60px, 10vw, 100px) clamp(10px, 4vw, 20px);
+    box-sizing: border-box;
 }
-
-
 
 .loginsignup-container {
-
-    width: 580px;
-
+    width: clamp(280px, 90vw, 580px);
+    max-width: 95%;
     background: white;
-
-    margin: auto;
-
-    padding: 40px 60px;
-
+    margin: 0 auto;
+    padding: clamp(20px, 5vw, 40px) clamp(20px, 6vw, 60px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border-radius: clamp(8px, 1.5vw, 12px);
 }
-
-
 
 .loginsignup-container h1 {
-
-    margin: 20px 0px;
-
+    margin: clamp(15px, 3vw, 20px) 0px;
+    font-size: clamp(24px, 4vw, 32px);
+    text-align: center;
 }
-
-
 
 .loginsignup-fields {
-
     display: flex;
-
     flex-direction: column;
-
-    gap: 25px;
-
-    margin-top: 30px;
-
+    gap: clamp(15px, 3vw, 25px);
+    margin-top: clamp(20px, 4vw, 30px);
 }
-
-
 
 .loginsignup-fields input {
-
-    height: 65px;
-
+    height: clamp(45px, 7vw, 65px);
     width: 100%;
-
-    padding-left: 20px;
-
+    padding: 0 clamp(15px, 3vw, 20px);
     border: 1px solid #c9c9c9;
-
     outline: none;
-
     color: #5c5c5c;
-
-    font-size: 18px;
-
+    font-size: clamp(16px, 2.5vw, 18px);
+    border-radius: clamp(6px, 1vw, 8px);
+    box-sizing: border-box;
 }
-
-
 
 .loginsignup-container button {
-
     width: 100%;
-
-    height: 65px;
-
+    height: clamp(45px, 7vw, 65px);
     color: white;
-
     background: #ff4141;
-
-    margin-top: 30px;
-
+    margin-top: clamp(20px, 4vw, 30px);
     border: none;
-
-    font-size: 24px;
-
+    font-size: clamp(18px, 3vw, 24px);
     font-weight: 500;
-
     cursor: pointer;
-
+    border-radius: clamp(6px, 1vw, 8px);
+    transition: background 0.3s ease;
 }
 
-
+.loginsignup-container button:hover {
+    background: #ff3333;
+}
 
 .loginsignup-login {
-
-    margin-top: 20px;
-
+    margin-top: clamp(15px, 3vw, 20px);
     color: #5c5c5c;
-
-    font-size: 18px;
-
+    font-size: clamp(16px, 2.5vw, 18px);
     font-weight: 500;
-
+    text-align: center;
 }
-
-
 
 .loginsignup-login span {
-
     color: #ff4141;
-
     font-weight: 600;
-
     cursor: pointer;
-
+    transition: color 0.3s ease;
 }
 
-
+.loginsignup-login span:hover {
+    color: #ff3333;
+}
 
 .loginsignup-agree {
-
     display: flex;
-
-    align-items: center;
-
-    margin-top: 25px;
-
-    gap: 15px;
-
+    align-items: flex-start;
+    margin-top: clamp(20px, 4vw, 25px);
+    gap: clamp(10px, 2vw, 15px);
     color: #5c5c5c;
+    font-size: clamp(14px, 2.2vw, 16px);
+}
 
-    font-size: 16px;
-
+.loginsignup-agree input[type="checkbox"] {
+    margin-top: clamp(2px, 0.5vw, 4px);
+    width: clamp(16px, 2.5vw, 20px);
+    height: clamp(16px, 2.5vw, 20px);
+    flex-shrink: 0;
 }

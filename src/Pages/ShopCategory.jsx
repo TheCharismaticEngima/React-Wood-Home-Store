@@ -9,7 +9,7 @@ const ShopCategory = (props) => {
     return(
         
         <div className="shopcategory">
-            
+            <div className="main-container">
             <div className="shopcategory-products">
                 {all_furniture.map ((item,i) => {
                     if (props.category === item.category) {
@@ -29,6 +29,7 @@ const ShopCategory = (props) => {
                     }
 
                 })}
+            </div>
             </div>
         </div>
     );

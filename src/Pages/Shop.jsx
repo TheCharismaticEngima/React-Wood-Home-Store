@@ -9,10 +9,11 @@ const Shop = () => {
     return(
          <>
          <Hero/>
+         <div className="main-container">
          <Popular />
          <NewCollection />
          <Newsletter />
-         
+         </div>
           <div className="shop">
            
         </div>

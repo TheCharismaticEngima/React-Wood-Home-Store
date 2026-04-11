@@ -4,8 +4,7 @@
     gap: clamp(8px, 1.5vw, 10px);
     width: 100%;
     min-width: 250px;
-    padding-bottom: clamp(10px, 2vw, 15px);
-    padding-top: clamp(3px, 1vw, 5px);
+    padding: clamp(10px, 2vw, 15px) clamp(15px, 3vw, 20px);
     box-sizing: border-box;
 }
 
