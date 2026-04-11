@@ -17,3 +17,8 @@
     object-fit: cover;
     border-radius: 8px;
 }
+
+/* Force strikethrough on old prices in shop category pages - using correct class name */
+.shopcategory-products .item-price-old {
+    text-decoration: line-through !important;
+}
