@@ -1,0 +1,27 @@
+.breadcrum {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #5c5c5c;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    margin: 60px 170px; /* Aligns with your Cart and Shop margins */
+
+    text-transform: capitalize;
+
+}
+
+
+
+.breadcrum img {
+
+    width: 10px; /* Keeps the arrow small and professional */
+
+}

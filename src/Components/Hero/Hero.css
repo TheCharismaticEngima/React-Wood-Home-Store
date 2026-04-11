@@ -1,0 +1,171 @@
+.hero {
+
+    min-height: 80vh;
+
+    display: flex; 
+
+    background: linear-gradient(180deg, #e5c431f4 0%, #62abef 100%);
+
+    flex-wrap: wrap;
+
+}
+
+.hero-left{
+
+   display: flex;
+
+   flex:1;
+
+   flex-direction: column; 
+
+   justify-content: center;
+
+   padding-left: clamp(20px, 8vw, 100px);
+
+   gap: clamp(15px, 3vw, 20px);
+
+   min-width: 300px;
+
+}
+
+.hero-left h1 {
+
+    font-size: clamp(30px, 5vw, 75px);
+
+    font-weight: 700;
+
+    color: #171717;
+
+    line-height: 1.1;
+
+    margin: 0;
+
+}
+
+
+
+.hero-left p {
+
+    font-size: clamp(16px, 2.5vw, 22px);
+
+    font-weight: 500;
+
+    color: #373737;
+
+}
+
+.hero-right{
+
+    flex: 1; 
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+.hero-right img{
+
+    width: clamp(200px, 60%, 90%);
+
+    height: auto;
+
+}
+
+.hero-latest-btn {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: clamp(10px, 2vw, 15px);
+
+    width: clamp(200px, 30vw, 280px);
+
+    height: clamp(40px, 5vw, 60px);
+
+    border-radius: 50px;
+
+    margin-top: clamp(15px, 2vw, 25px);
+
+    background: #ff4141; /* Primary action color */
+
+    color: white;
+
+    font-size: clamp(14px, 2vw, 18px);
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+.hero-latest-btn img {
+
+    width: clamp(15px, 2vw, 20px);
+
+    filter: invert(1);
+
+}
+
+.hero-right{
+
+    flex: 1; 
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 300px;
+
+}
+
+@media(min-width:640px){
+
+    .hero-latest-btn {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: clamp(10px, 2vw, 15px);
+
+    width: clamp(200px, 30vw, 280px);
+
+    height: clamp(40px, 5vw, 60px);
+
+    gap: 15px;
+
+    width: 280px;
+
+    height: 60px;
+
+    border-radius: 50px;
+
+    margin-top: 25px;
+
+    background: #ff4141; /* Primary action color */
+
+    color: white;
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+}

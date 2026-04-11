@@ -1,0 +1,46 @@
+.item{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(8px, 1.5vw, 10px);
+    width: 100%;
+    min-width: 250px;
+    padding-bottom: clamp(10px, 2vw, 15px);
+    padding-top: clamp(3px, 1vw, 5px);
+    box-sizing: border-box;
+}
+
+.item p {
+    font-weight: 500;
+    font-size: clamp(14px, 2vw, 16px);
+    color: #373737;
+    margin: 0;
+}
+
+.item img {
+    width: 100%;
+    height: clamp(280px, 40vw, 350px);
+    display: block;
+    object-fit: cover;
+}
+
+.item-price{
+    display: flex;
+    gap: clamp(15px, 3vw, 20px);
+}
+
+.item-new-price {
+    font-weight: 600;
+    font-size: clamp(16px, 2.5vw, 18px);
+    color: #171717;
+}
+
+.item-old-price{
+    font-weight: 500;
+    font-size: clamp(16px, 2.5vw, 18px);
+    color: #8c8c8c;
+    text-decoration: line-through;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}

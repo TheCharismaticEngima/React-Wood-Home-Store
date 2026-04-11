@@ -1,0 +1,64 @@
+.popular {
+
+    background: linear-gradient(skyblue, rgb(131, 199, 95));
+
+    margin: 0;
+
+    /* 1. Add padding to stop "Margin Collapsing" and remove top space */
+
+    padding: clamp(30px, 5vw, 50px) 0; 
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+
+.popular h1 {
+
+    background-color: rgb(227, 222, 155);
+
+    /* 2. This makes the background color wrap ONLY the text */
+
+    display: inline-block; 
+
+    padding: clamp(3px, 1vw, 5px) clamp(10px, 2vw, 15px);
+
+    margin: 0; /* Removes the default margin that creates the gap */
+
+    border-radius: 4px;
+
+    font-size: clamp(20px, 3vw, 28px);
+
+}
+
+
+
+.popular hr {
+
+    width: clamp(120px, 15vw, 200px);
+
+    height: clamp(4px, 0.8vw, 6px);
+
+    border-radius: 10px;
+
+    background: #252525;
+
+    border: none; /* Removes the default grey border around <hr> */
+
+    margin-top: clamp(8px, 1.5vw, 10px); /* Space between h1 and the line */
+
+}
+
+.popular-item{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: clamp(20px, 3vw, 30px);
+    padding: 0 clamp(20px, 4vw, 40px);
+    width: 100%;
+    padding-bottom: 10px;
+}

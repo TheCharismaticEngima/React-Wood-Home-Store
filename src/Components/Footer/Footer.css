@@ -1,0 +1,101 @@
+.footer {
+    display: flex;
+    flex-direction: column;
+    background: #0A192F; /* Your dark theme */
+    color: #dbdfe6;
+    padding: clamp(30px, 6vw, 60px) clamp(20px, 4vw, 10%);
+    gap: clamp(25px, 4vw, 50px);
+    align-items: center;
+}
+
+/* Tier 1: Logo Section */
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    
+    gap: 10px;
+}
+
+.footer-logo img {
+    width: clamp(50px, 8vw, 80px); /* Slightly scaled down for elegance */
+    height: auto;
+}
+
+.footer-logo p {
+    background: #FFD700; /* Bold Yellow */
+    color: #1d096c; /* Your Dark Blue */
+    font-weight: 800;
+    font-size: clamp(16px, 3vw, 22px);
+    padding: clamp(3px, 1vw, 5px) clamp(8px, 2vw, 15px);
+    margin-left: clamp(-20px, -4vw, -40px);
+    margin-top: 0px;
+    width: fit-content; /* Only as wide as the text */
+    text-transform: uppercase;
+}
+
+.footer-logo p span {
+    color: #8B4513; /* Professional Brown */
+}
+
+/* Tier 2: Navigation & Socials */
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: clamp(20px, 6vw, 80px);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.nav-menu li {
+    font-size: clamp(14px, 2vw, 16px);
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s;
+    opacity: 0.8;
+}
+
+.nav-menu li a {
+    color: #dbdfe6;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-menu li:hover {
+    opacity: 1;
+    color: #FFD700; /* Highlights in yellow to match logo */
+}
+
+.nav-menu li:hover a {
+    color: #FFD700;
+}
+
+.social-media {
+    display: flex;
+    gap: clamp(15px, 4vw, 30px);
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.social-media img {
+    width: clamp(20px, 4vw, 30px);
+    height: auto;
+    
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.social-media img:hover {
+    transform: translateY(-5px);
+}
+
+/* Tier 3: The Floor (Copyright) */
+.copyright-text {
+    width: 100%;
+    border-top: 1px solid #333; /* Subtle separation line */
+    padding-top: clamp(15px, 3vw, 25px);
+    font-size: clamp(12px, 2vw, 14px);
+    color: #888;
+    text-align: center;
+}

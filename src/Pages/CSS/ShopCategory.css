@@ -1,0 +1,15 @@
+.shopcategory{
+    padding: clamp(10px, 2vw, 15px);
+}
+.shopcategory-products{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: clamp(20px, 3vw, 30px) clamp(15px, 2.5vw, 20px);
+    padding: 0 clamp(20px, 4vw, 40px);
+}
+.shopcategory-products img {
+    width: 100%;
+    height: clamp(220px, 30vw, 300px);
+    object-fit: cover;
+    border-radius: 8px;
+}
